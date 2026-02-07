@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "991012571109",
+    "project_id": "smartground-c66cd",
+    "storage_bucket": "smartground-c66cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:991012571109:android:5eeafc62b41d61308bd10c",
+        "android_client_info": {
+          "package_name": "com.example.smartground"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwyI-WK9mGxLqlh7O3c608hc0IAddltmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

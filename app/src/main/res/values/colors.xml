@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Blues -->
+    <color name="blue_primary">#1E3A8A</color>
+    <color name="blue_secondary">#3B82F6</color>
+    <color name="blue_soft">#DBEAFE</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Status -->
+    <color name="success">#16A34A</color>
+    <color name="error">#DC2626</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_main">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+
+</resources>

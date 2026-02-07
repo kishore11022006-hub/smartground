@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.smartground">
+    <!-- Location permissions -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:name=".MyApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SmartGround"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartGround">
+        <activity
+            android:name=".OwnerBookingAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".BookingModel"
+            android:exported="false" />
+        <activity
+            android:name=".OwnerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OwnerRequestActivity"
+            android:exported="false" /> <!-- Launcher -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Auth -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" /> <!-- User flow -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GroundsListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyBookingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RequestOwnerActivity"
+            android:exported="false" /> <!-- Admin -->
+        <activity
+            android:name=".AdminBookingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminOwnerRequestsActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
